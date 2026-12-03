@@ -1,5 +1,12 @@
 # Family Time: Episodio 3 en español
 
+[![Visitas](https://hits.sh/github.com/SrCodexStudio/FamilyTime.svg?label=visitas&color=4c9a2a)](https://hits.sh/github.com/SrCodexStudio/FamilyTime/)
+[![Descargas](https://img.shields.io/github/downloads/SrCodexStudio/FamilyTime/total?label=descargas&color=e07a1f)](https://github.com/SrCodexStudio/FamilyTime/releases)
+[![Última versión](https://img.shields.io/github/v/release/SrCodexStudio/FamilyTime?label=versi%C3%B3n)](https://github.com/SrCodexStudio/FamilyTime/releases/latest)
+[![Estrellas](https://img.shields.io/github/stars/SrCodexStudio/FamilyTime?label=estrellas&style=flat)](https://github.com/SrCodexStudio/FamilyTime/stargazers)
+![Plataforma](https://img.shields.io/badge/plataforma-Windows%20%7C%20DirectX%2012-0078d4)
+![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-c60b1e)
+
 Traducción no oficial al español de **Family Time, Episodio 3**. Es un fork del juego original en inglés: el juego, sus personajes, su arte y su código pertenecen a su autor, **sgthale**. Este repositorio solo contiene el trabajo de traducción y adaptación al español.
 
 Si te gusta el juego, apoya a su creador en Patreon: https://www.patreon.com/cw/sgthale
@@ -31,6 +38,7 @@ Las partidas guardadas y los ajustes no se guardan en la carpeta del juego, sino
 - Ajuste automático del tamaño de letra en los textos que crecieron al traducirse, para que nada se salga de su caja ni se monte sobre otro texto.
 - Ajustes a mano en los botones del menú principal, en Guardar/Cargar y en la página de Controles.
 - Frases acortadas en los tutoriales para que quepan en su página.
+- Al abrir el juego, la pantalla de carga muestra el crédito del fork durante unos segundos.
 - Los nombres de las acciones en Controles están traducidos sin cambiar sus identificadores internos, así que reasignar teclas sigue funcionando.
 
 Algunas palabras se dejan en inglés a propósito porque el juego las usa internamente:
